@@ -1,16 +1,30 @@
-## Hi there 👋
+# OLRIAR — Premium Website Design & Development
 
-<!--
-**hr2485037-ai/hr2485037-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Turning business ideas into powerful digital experiences.**
 
-Here are some ideas to get you started:
+Welcome to **OlRiar**, a creative website development studio focused on building modern, professional, responsive and interactive websites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Portfolio:** https://olriarstudio.netlify.app  
+🏢 **Website:** https://olriar.netlify.app  
+📩 **Business Enquiries:** razahussein407@gmail.com
+
+## Our Services
+
+- Custom Website Development
+- Business Website Design
+- E-commerce Development
+- Website Redesign
+- Responsive Web Design
+- Interactive Web Experiences
+
+## Explore Our Work
+
+Visit our portfolio to explore our website designs and creative projects.
+
+## Technologies
+
+HTML · CSS · JavaScript · React · Vite
+
+---
+
+**OLRIAR — Building Digital Experiences.**
